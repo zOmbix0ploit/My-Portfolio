@@ -1026,14 +1026,14 @@ function Contact({ onProject }) {
             </span>
             <ArrowUpRight size={16} />
           </a>
-          <a href="https://github.com/zOmbix0ploit" target="_blank" rel="noopener noreferrer">
+          <a href="https://github.com/zOmbix0ploit" target="_blank" rel="me noopener noreferrer">
             <ExternalLink />
             <span>
               <small>GITHUB</small>github.com/zOmbix0ploit
             </span>
             <ArrowUpRight size={16} />
           </a>
-          <a href="https://www.linkedin.com/in/nethuna-sahas-a83544394/" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.linkedin.com/in/nethuna-sahas-a83544394/" target="_blank" rel="me noopener noreferrer">
             <ExternalLink />
             <span>
               <small>LINKEDIN</small>linkedin.com/in/nethuna-sahas
@@ -1238,7 +1238,7 @@ export function App() {
         <footer className="site-footer">
           <div className="footer-wrap">
             <span className="display footer-brand">NETHUNA SAHAS<span>®</span></span>
-            <p className="footer-copy">© 2026 NETHUNA SAHAS. FOUNDER AT NEVUCORE. ALL RIGHTS RESERVED.</p>
+            <p className="footer-copy">© 2026 NETHUNA SAHAS — OFFICIAL WEBSITE. FOUNDER AT NEVUCORE. ALL RIGHTS RESERVED.</p>
             <div className="footer-links">
               <a href="#home">Back to Top <ArrowDown style={{ transform: 'rotate(180deg)' }} size={14} /></a>
             </div>
