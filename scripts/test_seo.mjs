@@ -40,7 +40,7 @@ console.log('Missing Title Words in Body:', missingTitleWords);
 const sitemap = fs.readFileSync('sitemap.xml', 'utf-8');
 const robots = fs.readFileSync('robots.txt', 'utf-8');
 console.log('sitemap.xml has no /about 404:', !sitemap.includes('/about'));
-console.log('robots.txt valid:', robots.includes('https://nethuna.nevucore.com/sitemap.xml'));
+console.log('robots.txt valid:', robots.includes('https://nevucore.com/sitemap.xml'));
 
 if (words.length < 250 || paragraphs.length < 5 || avgWords < 13 || missingTitleWords.length > 0) {
   console.error('SEO audit threshold failed!');
