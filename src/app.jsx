@@ -1240,6 +1240,8 @@ export function App() {
             <span className="display footer-brand">NETHUNA SAHAS<span>®</span></span>
             <p className="footer-copy">© 2026 NETHUNA SAHAS — OFFICIAL WEBSITE. FOUNDER AT NEVUCORE. ALL RIGHTS RESERVED.</p>
             <div className="footer-links">
+              <a href="https://dev.nevucore.com/" target="_blank" rel="noopener noreferrer">Dev Portal</a>
+              <a href="https://kd-ads.nevucore.com/" target="_blank" rel="noopener noreferrer">KD Gems</a>
               <a href="#home">Back to Top <ArrowDown style={{ transform: 'rotate(180deg)' }} size={14} /></a>
             </div>
           </div>
