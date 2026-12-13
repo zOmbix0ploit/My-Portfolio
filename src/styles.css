@@ -774,3 +774,60 @@
     padding: 12px 14px !important;
   }
 }
+
+/* Static SEO Shell (displayed before React hydrates) */
+.seo-shell {
+  background: #0a0a0c;
+  color: #f5f5f7;
+  font-family: 'Manrope', sans-serif;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  line-height: 1.7;
+}
+
+.seo-shell-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #22232b;
+  padding-bottom: 20px;
+  margin-bottom: 40px;
+}
+
+.seo-shell-brand {
+  color: #ffffff;
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: 0.06em;
+}
+
+.seo-shell-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.seo-shell-nav a {
+  color: #d0d2dc;
+  text-decoration: none;
+}
+
+.seo-shell-section {
+  margin-bottom: 48px;
+}
+
+.seo-shell-portrait {
+  border-radius: 12px;
+  margin: 16px 0;
+}
+
+.seo-shell-link {
+  color: #ff4d5a;
+}
+
+.seo-shell-footer {
+  border-top: 1px solid #22232b;
+  padding-top: 20px;
+  color: #9ea2b0;
+}
+
